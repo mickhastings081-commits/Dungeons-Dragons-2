@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20pxpx;
+    font-weight: 750;
+    color: black;
+}
+
+.logo img {
+    width: 50px;
+    position: relative;
+    margin-right: 500p;
+}
+
+.search_icon  img {
+    width: 40px;
+}
+
+.navbar {
+    display: flex;
+    background-color: rgba(0, 183, 255, 0.384);
+    height: 70px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav_list {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+.sub_menu {
+    position: absolute;
+    display: none;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid;
+}
+
+.hamburger_menu {
+    position: absolute;
+    display: none;
+}
+
+a:hover {
+    color: darkcyan;
+}
+
+.nav_list_item:hover .sub_menu {
+    display: block;
+    list-style-type: none;
+    margin-top: 0px;
+}
+
+body:has(.nav_list_item:hover) {
+    filter: grayscale(99%);
+}
+
+.sub_menu li:first-of-type {
+    margin-top: 10px;
+}
+
+.sub_menu li {
+    border-top: 1px solid black;
+    padding: 20px 0;
+}
+
+.nav_list_hamburger_menu {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .nav_list, .search_icon {
+        display: none;
+    }
+
+    .logo {
+        margin-left: 50px;
+        width: 100%;
+    }
+
+    .hamburger_menu {
+        display: block;
+        right: 15px;
+        top: 10px;
+        width: 100px;
+    }
+
+    .hamburger_menu img {
+        width: 50px;
+    }
+
+    .hamburger_menu:hover .nav_list_hamburger_menu {
+        display: block;
+        list-style-type: none;
+    }
+
+    body:has(.hamburger_menu:hover) {
+        filter: grayscale(99%);
+    }
+
+    .nav_list_hamburger_menu li {
+        border-top: 1px solid black;
+        background-color: white;
+        border: 1px solid;
+        padding: 10px;
+        margin-top: 6px;
+    }
+}
+
+.dnd_title {
+    display: flex;
+    justify-content: center;
+}
+
+.index_image {
+    display: flex;
+    justify-content: center;
+}
+
+.class_list {
+    margin-left: 30px;
+
+    a {
+        font-size: medium;
+    }
+
+    li {
+        margin-top: 20px;
+    }
+}
+
+.races_list {
+    margin-left: 30px;
+
+    a {
+        font-size: medium;
+    }
+
+    li {
+        margin-top: 20px;
+    }
+}
+
+footer {
+    text-align: center;
+}
+
+button {
+    background-color: beige;
+    border-width: 1px;
+    padding: 5px;
+    border-radius: 200px;
+    margin-left: 20px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(167, 167, 149);
+}

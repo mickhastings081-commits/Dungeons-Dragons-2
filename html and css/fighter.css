@@ -1,0 +1,38 @@
+body {
+    background-color: rgba(255, 0, 0, 0.587);
+}
+
+.description {
+    display: inline-block;
+    margin-left: 10px;
+    border: solid;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+.image {
+    display: block;
+    position: relative;
+    margin-left: 390px;
+    bottom: 250px;
+
+    footer {
+        text-align: center;
+    }
+}
+
+.table {
+    display: block;
+    position: relative;
+    margin-left: 10px;
+    bottom: 450px;
+}
+
+.home {
+    display: block;
+    position: relative;
+    bottom: 430px;
+    margin-left: 10px;
+}
